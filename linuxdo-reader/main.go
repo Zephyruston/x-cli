@@ -1,6 +1,6 @@
 package main
 
-import "github.com/cl/linuxdo-reader/cmd"
+import "linuxdo-reader/cmd"
 
 func main() {
 	cmd.Execute()

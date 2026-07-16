@@ -1,4 +1,4 @@
-module github.com/cl/linuxdo-reader
+module linuxdo-reader
 
 go 1.25.1
 

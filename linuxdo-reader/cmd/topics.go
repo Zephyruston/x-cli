@@ -3,9 +3,9 @@ package cmd
 import (
 	"fmt"
 
-	"github.com/cl/linuxdo-reader/internal/fetch"
-	"github.com/cl/linuxdo-reader/internal/output"
 	"github.com/spf13/cobra"
+	"linuxdo-reader/internal/fetch"
+	"linuxdo-reader/internal/output"
 )
 
 var (

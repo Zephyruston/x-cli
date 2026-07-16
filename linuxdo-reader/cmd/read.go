@@ -4,10 +4,10 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/cl/linuxdo-reader/internal/fetch"
-	"github.com/cl/linuxdo-reader/internal/model"
-	"github.com/cl/linuxdo-reader/internal/output"
 	"github.com/spf13/cobra"
+	"linuxdo-reader/internal/fetch"
+	"linuxdo-reader/internal/model"
+	"linuxdo-reader/internal/output"
 )
 
 var (

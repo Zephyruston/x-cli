@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/cl/linuxdo-reader/internal/model"
+	"linuxdo-reader/internal/model"
 )
 
 // FormatJSON outputs the topic as JSON: {"ok": true, "data": {...}}

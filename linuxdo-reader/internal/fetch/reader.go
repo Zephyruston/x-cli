@@ -10,9 +10,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/cl/linuxdo-reader/internal/browser"
-	"github.com/cl/linuxdo-reader/internal/model"
 	"golang.org/x/net/html"
+	"linuxdo-reader/internal/browser"
+	"linuxdo-reader/internal/model"
 )
 
 const (
